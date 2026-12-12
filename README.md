@@ -1,0 +1,80 @@
+# uses
+
+My current setup, what I'm keeping an eye on, and what I tried and dropped. Mostly for me; browse freely.
+
+## Using
+
+### Claude Code Plugins
+
+- [gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) – Architecture diagrams, explanations and Mermaid source for any public GitHub repo.
+- [humanizer](https://github.com/blader/humanizer) – Rewrites AI-sounding text so it reads like a person wrote it, without changing the meaning.
+- [i-have-adhd](https://github.com/ayghri/i-have-adhd) – Stops the agent from burying the answer. ADHD-friendly output.
+- [mattpocock/skills](https://github.com/mattpocock/skills) – Matt Pocock's engineering skills: TDD, code review, domain modeling, PR writing.
+- [ponytail](https://github.com/DietrichGebert/ponytail) – Makes the agent think like the laziest senior dev: smallest change that fully works.
+- [superpowers](https://github.com/obra/superpowers) – Brainstorm → plan → build workflow with skills for TDD, debugging and review.
+- [taste-skill](https://github.com/Leonxlnx/taste-skill) – Anti-slop frontend skill: polished, non-generic sites, checked in a real browser.
+- [tmac-skills](https://github.com/tyler-macinnis/tmac-skills) – My own skills: a report of every command and skill I can run, built-ins included, and plugin updates.
+- [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) – UI/UX design intelligence: styles, palettes, font pairings and UX guidelines.
+
+### Connectors (MCP)
+
+- [Binary Ninja MCP](https://github.com/fosdickio/binary_ninja_mcp) – Binary Ninja plugin exposing an MCP server for agent-assisted reversing.
+- [Cheat Engine MCP Bridge](https://github.com/miscusi-peek/cheatengine-mcp-bridge) – Drive Cheat Engine from an agent: memory analysis, pointer scanning, reversing.
+- [Notion MCP](https://github.com/makenotion/notion-mcp-server) – Official Notion server: search, read and write pages and databases.
+- [Prism](https://github.com/FortoGraphy/prism-download-manager) – Open-source download manager with an MCP server, so the agent can queue downloads.
+
+### Claude Setup
+
+- Claude Code desktop app on Windows, default model Opus with a 1M-token auto-compact window.
+- Claude Docs & Artifacts – shareable docs and pages published from a session.
+- Claude in Chrome – the agent drives my real browser.
+- Computer use – the agent controls desktop apps through screenshots.
+- No Claude attribution in commits or PRs: a global `CLAUDE.md` rule plus empty `attribution` in `settings.json`.
+
+### Dev Tools
+
+- [SourceGit](https://github.com/sourcegit-org/sourcegit) – Fast cross-platform Git GUI.
+- [Starship](https://github.com/starship/starship) – Minimal, fast, customizable shell prompt.
+- [VS Code](https://github.com/microsoft/vscode) – Editor.
+
+### VS Code Extensions
+
+<details>
+<summary>Show the list</summary>
+
+- [AHK++](https://marketplace.visualstudio.com/items?itemName=mark-wiemer.vscode-autohotkey-plus-plus) – AutoHotkey v1 and v2 language support: IntelliSense, debugging, formatting.
+- [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) – Colors comments by kind: alerts, questions, TODOs.
+- [Better Git Line Blame](https://marketplace.visualstudio.com/items?itemName=mk12.better-git-line-blame) – Shows git blame for the current line.
+- [Claude Code for VS Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) – Claude Code inside the editor, with diffs to review.
+- [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) – Spell checker for source code.
+- [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens) – Shows errors and warnings inline, on the line they belong to.
+- [Format in context menus](https://marketplace.visualstudio.com/items?itemName=lacroixdavid1.vscode-format-context-menu) – Format several files at once from the right-click menu.
+- [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow) – Colors indentation levels so they're easier to read.
+- [Inno Setup](https://marketplace.visualstudio.com/items?itemName=chouzz.vscode-innosetup) – Syntax, snippets and build tasks for Inno Setup scripts.
+- [Markdown Editor for Humans](https://marketplace.visualstudio.com/items?itemName=concretio.markdown-for-humans) – WYSIWYG Markdown editor with visual tables and Mermaid.
+- [markdownlint](https://marketplace.visualstudio.com/items?itemName=davidanson.vscode-markdownlint) – Markdown linting and style checks.
+- [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=pkief.material-icon-theme) – Material Design file and folder icons.
+- [Project Manager](https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager) – Switch between projects quickly.
+- [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) – Python language server.
+- [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) – Python language support.
+- [Python Debugger](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy) – Python debugging with debugpy.
+- [Python Environments](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs) – One place to manage Python environments.
+- [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) – Colors CSV and TSV columns and runs SQL-like queries on them.
+- [Remove empty lines](https://marketplace.visualstudio.com/items?itemName=usernamehw.remove-empty-lines) – Removes blank lines from a document or selection.
+- [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) – Ruff linter and formatter for Python.
+- [SQL Server (mssql)](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql) – Connect to, query and design SQL Server and Azure SQL databases.
+- [VSCode Tasks in Sidebar](https://marketplace.visualstudio.com/items?itemName=iulian-radu-at.vscode-tasks-sidebar) – Lists every VS Code task in the sidebar.
+- [XML CDATA XSLT Highlighting](https://marketplace.visualstudio.com/items?itemName=christinarauscher.xml-cdata-xslt-highlighting) – XSLT syntax highlighting inside CDATA sections of XML files.
+- [XML Tools](https://marketplace.visualstudio.com/items?itemName=dotjoshjohnson.xml) – XML formatting, XQuery and XPath tools.
+
+</details>
+
+## Watching
+
+- [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) – Guidelines against common LLM coding pitfalls, from Karpathy's observations.
+- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) – Turns any software into a CLI an agent can drive.
+- [zword](https://github.com/sai2fast/zword) – Reverse engineering engine built for agents; decompiles whole binaries, answers backed by bytes.
+
+## Tried
+
+- [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** uninstalled 2026-12-12. It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
