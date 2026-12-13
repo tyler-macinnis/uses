@@ -29,6 +29,7 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 - Claude Docs & Artifacts – shareable docs and pages published from a session.
 - Claude in Chrome – the agent drives my real browser.
 - Computer use – the agent controls desktop apps through screenshots.
+- Global `CLAUDE.md` working rules: ponytail beats superpowers on scope and size, test before committing, one version bump per release.
 - No Claude attribution in commits or PRs: a global `CLAUDE.md` rule plus empty `attribution` in `settings.json`.
 
 ### Dev Tools
