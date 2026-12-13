@@ -33,6 +33,9 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 
 ### Dev Tools
 
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) – Builds and runs containers on your desktop, with a GUI.
+- [Odysseus](https://github.com/odysseus-dev/odysseus) – Self-hosted AI workspace for chat, agents, research, documents and local models.
+- [Ollama](https://github.com/ollama/ollama) – Runs large language models locally.
 - [SourceGit](https://github.com/sourcegit-org/sourcegit) – Fast cross-platform Git GUI.
 - [Starship](https://github.com/starship/starship) – Minimal, fast, customizable shell prompt.
 - [VS Code](https://github.com/microsoft/vscode) – Editor.
