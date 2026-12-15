@@ -30,7 +30,7 @@ Lists are alphabetical by name, ignoring case.
 - En dash after the link. No versions, dates, stars or other tags.
 - The second form is for Tried only.
 - VS Code extensions use their display name and link to `https://marketplace.visualstudio.com/items?itemName=<publisher.name>`. Their list sits inside a `<details>` block under the heading, with `<summary>Show the list</summary>` and a blank line before and after the list.
-- Claude Setup entries have no link. One may have a nested list for detail.
+- Claude Setup entries have no link. The global `CLAUDE.md` is copied in full into a `<details>` block after the list, with `<summary>Show my global CLAUDE.md</summary>` and the file in a ` ```markdown ` fence.
 - Write the one line from the tool's README or description, in plain words.
 
 ## Rules

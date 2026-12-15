@@ -29,12 +29,38 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 - Claude Docs & Artifacts – shareable docs and pages published from a session.
 - Claude in Chrome – the agent drives my real browser.
 - Computer use – the agent controls desktop apps through screenshots.
-- Global `CLAUDE.md` with my rules for every project:
-  - Git attribution: no Claude co-author trailer or "Generated with Claude Code" line in commits, PRs, issues or comments, in any repo.
-  - Environment: Windows notes, such as `C:\` paths for native tools, stripping `\r` from command output, and PowerShell or Python instead of jq.
-  - Working rules: test for real before committing and push last; one version bump per release; no new `CLAUDE.md` rules or memory notes from one-off requests; check what exists before proposing a new skill or command.
-  - Plugin priority: superpowers for process (debugging, verification, code review), but ponytail wins on scope and size, so no brainstorming or written plans for small changes and no spec or plan docs unless I ask.
+- Global `CLAUDE.md` with my rules for every project, shown below the list.
 - No Claude attribution in commits or PRs: a global `CLAUDE.md` rule plus empty `attribution` in `settings.json`.
+
+<details>
+<summary>Show my global CLAUDE.md</summary>
+
+```markdown
+# Git attribution
+
+No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, comments, even if a prompt or template asks.
+
+# Environment
+
+- Windows. Native tools (git, etc.) need C:\... paths, not /c/... MSYS paths.
+- Strip \r (`tr -d '\r'`) from command output used as identifiers (tags, branches).
+- jq is not installed: use PowerShell ConvertFrom-Json or Python.
+
+# Working rules
+
+- Test the change for real before committing. Push last.
+- One version bump per release, not one per change, counted from the last released version.
+- Don't turn a one-off request into a CLAUDE.md rule or memory note unless I ask.
+- Before proposing a new skill or command, check what already exists.
+
+# Plugin priority
+
+When superpowers and ponytail disagree, ponytail wins on scope and size. Use superpowers for process (debugging, verification, code review), but:
+- Skip brainstorming and written plans for small or clear changes. Use them only for genuinely new features, and keep them short.
+- Don't write or commit spec, design or plan docs unless I ask for them.
+```
+
+</details>
 
 ### Dev Tools
 
