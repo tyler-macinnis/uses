@@ -19,7 +19,7 @@ Compare what's installed with Using:
 - **Connectors (MCP):** the server names in `~/.claude.json` (top-level and per-project `mcpServers`). Read the names only. A listed connector with no local server is fine: account connectors such as Notion aren't in the local config.
 - **VS Code Extensions:** `code --list-extensions`. Each extension's display name and description are in its `package.json` under `~/.vscode/extensions/`.
 
-Claude Setup and Dev Tools are kept by hand: leave them alone unless I ask.
+Claude Setup and Dev Tools are kept by hand: leave them alone unless I ask. The one exception is the copy of my global `CLAUDE.md` under Claude Setup: if it differs from `~/.claude/CLAUDE.md`, ask Update or Skip, and before updating check the new text for anything private.
 
 Ask me about every difference with AskUserQuestion before writing anything: one question per tool, up to 4 per call, each saying what the tool does.
 
