@@ -29,7 +29,11 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 - Claude Docs & Artifacts – shareable docs and pages published from a session.
 - Claude in Chrome – the agent drives my real browser.
 - Computer use – the agent controls desktop apps through screenshots.
-- Global `CLAUDE.md` working rules: ponytail beats superpowers on scope and size, test before committing, one version bump per release.
+- Global `CLAUDE.md` with my rules for every project:
+  - Git attribution: no Claude co-author trailer or "Generated with Claude Code" line in commits, PRs, issues or comments, in any repo.
+  - Environment: Windows notes, such as `C:\` paths for native tools, stripping `\r` from command output, and PowerShell or Python instead of jq.
+  - Working rules: test for real before committing and push last; one version bump per release; no new `CLAUDE.md` rules or memory notes from one-off requests; check what exists before proposing a new skill or command.
+  - Plugin priority: superpowers for process (debugging, verification, code review), but ponytail wins on scope and size, so no brainstorming or written plans for small changes and no spec or plan docs unless I ask.
 - No Claude attribution in commits or PRs: a global `CLAUDE.md` rule plus empty `attribution` in `settings.json`.
 
 ### Dev Tools
