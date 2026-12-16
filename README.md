@@ -78,9 +78,7 @@ When superpowers and ponytail disagree, ponytail wins on scope and size. Use sup
 
 - [AHK++](https://marketplace.visualstudio.com/items?itemName=mark-wiemer.vscode-autohotkey-plus-plus) – AutoHotkey v1 and v2 language support: IntelliSense, debugging, formatting.
 - [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) – Colors comments by kind: alerts, questions, TODOs.
-- [Better Git Line Blame](https://marketplace.visualstudio.com/items?itemName=mk12.better-git-line-blame) – Shows git blame for the current line.
 - [Claude Code for VS Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) – Claude Code inside the editor, with diffs to review.
-- [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner) – Runs code files or snippets in dozens of languages with one click.
 - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) – Spell checker for source code.
 - [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens) – Shows errors and warnings inline, on the line they belong to.
 - [Format in context menus](https://marketplace.visualstudio.com/items?itemName=lacroixdavid1.vscode-format-context-menu) – Format several files at once from the right-click menu.
