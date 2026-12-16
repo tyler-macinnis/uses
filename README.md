@@ -65,7 +65,6 @@ When superpowers and ponytail disagree, ponytail wins on scope and size. Use sup
 ### Dev Tools
 
 - [Hermes Desktop](https://github.com/NousResearch/hermes-agent) – Desktop app for Nous Research's self-improving AI agent, which turns experience into skills.
-- [Odysseus](https://github.com/odysseus-dev/odysseus) – Self-hosted AI workspace for chat, agents, research, documents and local models.
 - [Ollama](https://github.com/ollama/ollama) – Runs large language models locally.
 - [SourceGit](https://github.com/sourcegit-org/sourcegit) – Fast cross-platform Git GUI.
 - [Starship](https://github.com/starship/starship) – Minimal, fast, customizable shell prompt.
