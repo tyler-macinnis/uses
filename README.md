@@ -45,6 +45,7 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 - Windows. Native tools (git, etc.) need C:\... paths, not /c/... MSYS paths.
 - Strip \r (`tr -d '\r'`) from command output used as identifiers (tags, branches).
 - jq is not installed: use PowerShell ConvertFrom-Json or Python.
+- Install Python packages only into a venv, never into the global Python.
 
 # Working rules
 
