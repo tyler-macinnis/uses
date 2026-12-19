@@ -66,7 +66,7 @@ When superpowers and ponytail disagree, ponytail wins on scope and size. Use sup
 ### Dev Tools
 
 - [Hermes Desktop](https://github.com/NousResearch/hermes-agent) – Desktop app for Nous Research's self-improving AI agent, which turns experience into skills.
-- [Ollama](https://github.com/ollama/ollama) – Runs large language models locally.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) – LLM inference in C/C++.
 - [SourceGit](https://github.com/sourcegit-org/sourcegit) – Fast cross-platform Git GUI.
 - [Starship](https://github.com/starship/starship) – Minimal, fast, customizable shell prompt.
 - [VS Code](https://github.com/microsoft/vscode) – Editor.
@@ -111,3 +111,4 @@ When superpowers and ponytail disagree, ponytail wins on scope and size. Use sup
 ## Tried
 
 - [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** uninstalled 2026-12-12. It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
+- [Ollama](https://github.com/ollama/ollama) – Runs large language models locally. **Dropped:** replaced by llama.cpp, which Hermes and Manual Assistant now use directly.
