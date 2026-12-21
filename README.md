@@ -110,5 +110,5 @@ When superpowers and ponytail disagree, ponytail wins on scope and size. Use sup
 
 ## Tried
 
-- [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** uninstalled 2026-12-12. It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
+- [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
 - [Ollama](https://github.com/ollama/ollama) – Runs large language models locally. **Dropped:** replaced by llama.cpp, which Hermes and Manual Assistant now use directly.

@@ -35,5 +35,5 @@ Lists are alphabetical by name, ignoring case.
 
 ## Rules
 
-- The repo is public: never add local paths, emails, tokens or anything else private. From local config, only a tool's name may appear.
+- The repo is public: never add local paths, emails, tokens or anything else private. From local config, only a tool's name may appear, except the copy of the global `CLAUDE.md` under Claude Setup, once its text has been checked for anything private.
 - No Claude attribution in commits or PRs.
