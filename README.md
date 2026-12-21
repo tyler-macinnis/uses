@@ -51,12 +51,7 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 - Test the change for real before committing. Push last.
 - One version bump per release, not one per change, counted from the last released version.
 - Don't turn a one-off request into a CLAUDE.md rule or memory note unless I ask.
-- Before proposing a new skill or command, check what already exists.
-
-# Plugin priority
-
-When superpowers and ponytail disagree, ponytail wins on scope and size. Use superpowers for process (debugging, verification, code review), but:
-- Skip brainstorming and written plans for small or clear changes. Use them only for genuinely new features, and keep them short.
+- Before proposing or building a new skill or command, check what already exists and tell me what it already covers.
 - Don't write or commit spec, design or plan docs unless I ask for them.
 ```
 
