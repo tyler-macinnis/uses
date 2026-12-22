@@ -45,6 +45,7 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 - Strip \r (`tr -d '\r'`) from command output used as identifiers (tags, branches).
 - jq is not installed: use PowerShell ConvertFrom-Json or Python.
 - Install Python packages only into a venv, never into the global Python.
+- The Cheat Engine MCP bridge serves one session at a time. If its tools say it is not reachable, another open session holds it: close that session, or stop its `cheatengine-mcp-bridge` python process.
 
 # Working rules
 
