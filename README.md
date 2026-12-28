@@ -18,7 +18,7 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 ### Connectors (MCP)
 
 - [Binary Ninja MCP](https://github.com/fosdickio/binary_ninja_mcp) – Binary Ninja plugin exposing an MCP server for agent-assisted reversing.
-- [Cheat Engine MCP Bridge](https://github.com/miscusi-peek/cheatengine-mcp-bridge) – Drive Cheat Engine from an agent: memory analysis, pointer scanning, reversing.
+- [Cheat Engine MCP Bridge](https://github.com/tyler-macinnis/cheatengine-mcp-bridge) – Drive Cheat Engine from an agent: memory analysis, pointer scanning, reversing. My fork, so several sessions can share it.
 - [Notion MCP](https://github.com/makenotion/notion-mcp-server) – Official Notion server: search, read and write pages and databases.
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) – Open-source download manager with an MCP server, so the agent can queue downloads.
 
@@ -45,7 +45,7 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 - Strip \r (`tr -d '\r'`) from command output used as identifiers (tags, branches).
 - jq is not installed: use PowerShell ConvertFrom-Json or Python.
 - Install Python packages only into a venv, never into the global Python.
-- The Cheat Engine MCP bridge serves one session at a time. If its tools say it is not reachable, another open session holds it: close that session, or stop its `cheatengine-mcp-bridge` python process.
+- The Cheat Engine MCP bridge is my fork (tyler-macinnis/cheatengine-mcp-bridge): sessions take turns, so several can use it at once. They share one Cheat Engine: the attached process, `scan_all` results and the 4 breakpoint slots are common to all. "Still in use by another MCP client" means a long command is running, or a session started before the fork holds the pipe and needs its connector restarted.
 
 # Working rules
 
