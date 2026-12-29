@@ -7,7 +7,6 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 ### Claude Code Plugins
 
 - [archify](https://github.com/tt-a1i/archify) – Turns a description, Mermaid or a codebase into interactive, editable HTML diagrams, checked before delivery.
-- [gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) – Architecture diagrams, explanations and Mermaid source for any public GitHub repo.
 - [humanizer](https://github.com/blader/humanizer) – Rewrites AI-sounding text so it reads like a person wrote it, without changing the meaning.
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) – Stops the agent from burying the answer. ADHD-friendly output.
 - [mattpocock/skills](https://github.com/mattpocock/skills) – Matt Pocock's engineering skills: TDD, code review, domain modeling, PR writing.
@@ -107,5 +106,6 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 
 ## Tried
 
+- [gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) – Architecture diagrams, explanations and Mermaid source for any public GitHub repo. **Dropped:** replaced by archify.
 - [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
 - [Ollama](https://github.com/ollama/ollama) – Runs large language models locally. **Dropped:** replaced by llama.cpp, which Hermes and Manual Assistant now use directly.
