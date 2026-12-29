@@ -106,6 +106,5 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 
 ## Tried
 
-- [gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) – Architecture diagrams, explanations and Mermaid source for any public GitHub repo. **Dropped:** replaced by archify.
 - [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
 - [Ollama](https://github.com/ollama/ollama) – Runs large language models locally. **Dropped:** replaced by llama.cpp, which Hermes and Manual Assistant now use directly.
