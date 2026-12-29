@@ -6,6 +6,7 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 
 ### Claude Code Plugins
 
+- [archify](https://github.com/tt-a1i/archify) – Turns a description, Mermaid or a codebase into interactive, editable HTML diagrams, checked before delivery.
 - [gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) – Architecture diagrams, explanations and Mermaid source for any public GitHub repo.
 - [humanizer](https://github.com/blader/humanizer) – Rewrites AI-sounding text so it reads like a person wrote it, without changing the meaning.
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) – Stops the agent from burying the answer. ADHD-friendly output.
