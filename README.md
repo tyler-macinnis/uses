@@ -26,7 +26,6 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 
 - Claude Code desktop app on Windows, default model Opus with a 1M-token auto-compact window.
 - Claude Docs & Artifacts – shareable docs and pages published from a session.
-- Claude in Chrome – the agent drives my real browser.
 - Computer use – the agent controls desktop apps through screenshots.
 - Global `CLAUDE.md` with my rules for every project, shown below the list.
 - No Claude attribution in commits or PRs: a global `CLAUDE.md` rule plus empty `attribution` in `settings.json`.
