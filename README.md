@@ -17,7 +17,7 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 
 ### Connectors (MCP)
 
-- [Binary Ninja MCP](https://github.com/fosdickio/binary_ninja_mcp) – Binary Ninja plugin exposing an MCP server for agent-assisted reversing.
+- [Binary Ninja MCP](https://docs.binary.ninja/guide/mcp.html) – MCP server built into Binary Ninja, for agent-assisted reversing.
 - [Cheat Engine MCP Bridge](https://github.com/tyler-macinnis/cheatengine-mcp-bridge) – Drive Cheat Engine from an agent: memory analysis, pointer scanning, reversing. My fork, so several sessions can share it.
 - [Notion MCP](https://github.com/makenotion/notion-mcp-server) – Official Notion server: search, read and write pages and databases.
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) – Open-source download manager with an MCP server, so the agent can queue downloads.
@@ -61,7 +61,7 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 ### Dev Tools
 
 - [Hermes Desktop](https://github.com/NousResearch/hermes-agent) – Desktop app for Nous Research's self-improving AI agent, which turns experience into skills.
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) – LLM inference in C/C++.
+- [Llama](https://github.com/ggml-org/Llama-Windows) – Windows tray app that downloads and runs local models with llama.cpp.
 - [SourceGit](https://github.com/sourcegit-org/sourcegit) – Fast cross-platform Git GUI.
 - [Starship](https://github.com/starship/starship) – Minimal, fast, customizable shell prompt.
 - [VS Code](https://github.com/microsoft/vscode) – Editor.
@@ -107,4 +107,5 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 ## Tried
 
 - [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) – LLM inference in C/C++. **Dropped:** replaced by the Llama app.
 - [Ollama](https://github.com/ollama/ollama) – Runs large language models locally. **Dropped:** replaced by llama.cpp, which Hermes and Manual Assistant now use directly.
