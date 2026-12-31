@@ -15,7 +15,7 @@ Make that one change: add something to Using, Watching or Tried, move it between
 
 Compare what's installed with Using:
 
-- **Claude Code Plugins:** the plugins in `~/.claude/plugins/installed_plugins.json`, matched to a repo through their marketplace in `~/.claude/plugins/known_marketplaces.json`. Personal skills go in this list too: each folder in `~/.claude/skills/` with a `SKILL.md`, matched by name. They don't record their repo, so for a new one, ask me for the link.
+- **Claude Code Plugins:** the plugins in `~/.claude/plugins/installed_plugins.json`, matched to a repo through their marketplace in `~/.claude/plugins/known_marketplaces.json`. A plugin set to `false` under `enabledPlugins` in `~/.claude/settings.json` is disabled: if it's listed in any section, leave it there and don't ask. Personal skills go in this list too: each folder in `~/.claude/skills/` with a `SKILL.md`, matched by name. They don't record their repo, so for a new one, ask me for the link.
 - **Connectors (MCP):** the server names in `~/.claude.json` (top-level and per-project `mcpServers`). Read the names only. A listed connector with no local server is fine: account connectors such as Notion aren't in the local config.
 - **VS Code Extensions:** `code --list-extensions`. Each extension's display name and description are in its `package.json` under `~/.vscode/extensions/`.
 
