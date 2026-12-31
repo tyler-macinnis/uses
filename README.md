@@ -59,8 +59,8 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 
 ### Dev Tools
 
-- [Hermes Desktop](https://github.com/NousResearch/hermes-agent) – Desktop app for Nous Research's self-improving AI agent, which turns experience into skills.
 - [Llama](https://github.com/ggml-org/Llama-Windows) – Windows tray app that downloads and runs local models with llama.cpp.
+- [OpenCode](https://github.com/anomalyco/opencode) – Open-source coding agent with a desktop app, for any model provider, local models included.
 - [SourceGit](https://github.com/sourcegit-org/sourcegit) – Fast cross-platform Git GUI.
 - [Starship](https://github.com/starship/starship) – Minimal, fast, customizable shell prompt.
 - [VS Code](https://github.com/microsoft/vscode) – Editor.
@@ -106,5 +106,6 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 ## Tried
 
 - [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
+- [Hermes Desktop](https://github.com/NousResearch/hermes-agent) – Desktop app for Nous Research's self-improving AI agent, which turns experience into skills. **Dropped:** replaced by OpenCode.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) – LLM inference in C/C++. **Dropped:** replaced by the Llama app.
 - [Ollama](https://github.com/ollama/ollama) – Runs large language models locally. **Dropped:** replaced by llama.cpp, which Hermes and Manual Assistant now use directly.
