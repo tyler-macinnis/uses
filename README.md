@@ -12,9 +12,11 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 - [llm-council](https://github.com/aiwithremy/claude-skills-llm-council) – Runs a decision past five AI advisors who review each other's answers, then gives one final verdict.
 - [mattpocock/skills](https://github.com/mattpocock/skills) – Matt Pocock's engineering skills: TDD, code review, domain modeling, PR writing.
 - [ponytail](https://github.com/DietrichGebert/ponytail) – Makes the agent think like the laziest senior dev: smallest change that fully works.
+- [superpowers](https://github.com/obra/superpowers) – Brainstorm → plan → build workflow with skills for TDD, debugging and review. **Enabled only when needed.**
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) – Anti-slop frontend skill: polished, non-generic sites, checked in a real browser.
 - [tmac-skills](https://github.com/tyler-macinnis/tmac-skills) – My own skills: a report of every command and skill I can run, built-ins included, and plugin updates.
 - [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) – UI/UX design intelligence: styles, palettes, font pairings and UX guidelines.
+- [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) – Turns a codebase, wiki or docs into an interactive knowledge graph you can explore, search and ask questions about. **Enabled only when needed.**
 
 ### Connectors (MCP)
 
@@ -101,8 +103,6 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 
 - [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) – Guidelines against common LLM coding pitfalls, from Karpathy's observations.
 - [CLI-Anything](https://github.com/HKUDS/CLI-Anything) – Turns any software into a CLI an agent can drive.
-- [superpowers](https://github.com/obra/superpowers) – Brainstorm → plan → build workflow with skills for TDD, debugging and review.
-- [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) – Turns a codebase, wiki or docs into an interactive knowledge graph you can explore, search and ask questions about.
 - [zword](https://github.com/sai2fast/zword) – Reverse engineering engine built for agents; decompiles whole binaries, answers backed by bytes.
 
 ## Tried
