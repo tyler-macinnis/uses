@@ -108,4 +108,4 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 - [gstack](https://github.com/garrytan/gstack) – Review, QA, a destructive-command guard and evidence-carrying PRs, as a large workflow suite. **Dropped:** It overlaps superpowers and mattpocock/skills, and needs a separate setup step on top of the plugin.
 - [Hermes Desktop](https://github.com/NousResearch/hermes-agent) – Desktop app for Nous Research's self-improving AI agent, which turns experience into skills. **Dropped:** replaced by OpenCode.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) – LLM inference in C/C++. **Dropped:** replaced by the Llama app.
-- [Ollama](https://github.com/ollama/ollama) – Runs large language models locally. **Dropped:** replaced by llama.cpp, which Hermes and Manual Assistant now use directly.
+- [Ollama](https://github.com/ollama/ollama) – Runs large language models locally. **Dropped:** replaced by llama.cpp, which OpenCode and Manual Assistant now use directly.
