@@ -9,6 +9,7 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 - [archify](https://github.com/tt-a1i/archify) – Turns a description, Mermaid or a codebase into interactive, editable HTML diagrams, checked before delivery.
 - [humanizer](https://github.com/blader/humanizer) – Rewrites AI-sounding text so it reads like a person wrote it, without changing the meaning.
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) – Stops the agent from burying the answer. ADHD-friendly output.
+- [llm-council](https://github.com/aiwithremy/claude-skills-llm-council) – Runs a decision past five AI advisors who review each other's answers, then gives one final verdict.
 - [mattpocock/skills](https://github.com/mattpocock/skills) – Matt Pocock's engineering skills: TDD, code review, domain modeling, PR writing.
 - [ponytail](https://github.com/DietrichGebert/ponytail) – Makes the agent think like the laziest senior dev: smallest change that fully works.
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) – Anti-slop frontend skill: polished, non-generic sites, checked in a real browser.
