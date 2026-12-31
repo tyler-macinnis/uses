@@ -16,7 +16,7 @@ This is the only copy of the format: change it here, not in the command.
 
 Everything lives in `README.md`, in three sections:
 
-- **Using** has subsections in this order: Claude Code Plugins, Connectors (MCP), Claude Setup, Dev Tools, VS Code Extensions.
+- **Using** has subsections in this order: Claude Code Plugins, Situational Plugins, Connectors (MCP), Claude Setup, Dev Tools, VS Code Extensions.
 - **Watching** is one flat list.
 - **Tried** is one flat list of things used and dropped, each with the owner's reason.
 
@@ -24,13 +24,12 @@ Lists are alphabetical by name, ignoring case.
 
 ```markdown
 - [name](https://github.com/owner/repo) – One line on what it does.
-- [name](https://github.com/owner/repo) – One line on what it does. **Enabled only when needed.**
 - [name](https://github.com/owner/repo) – One line on what it does. **Dropped:** the owner's reason.
 ```
 
 - En dash after the link. No versions, dates, stars or other tags.
-- The second form is for plugins under Using that the owner keeps disabled and turns on when needed.
-- The third form is for Tried only.
+- The second form is for Tried only.
+- Situational Plugins holds the plugins the owner keeps installed but disabled, and enables when needed. One sentence under the heading says so.
 - VS Code extensions use their display name and link to `https://marketplace.visualstudio.com/items?itemName=<publisher.name>`. Their list sits inside a `<details>` block under the heading, with `<summary>Show the list</summary>` and a blank line before and after the list.
 - Claude Setup entries have no link. The global `CLAUDE.md` is copied in full into a `<details>` block after the list, with `<summary>Show my global CLAUDE.md</summary>` and the file in a ` ```markdown ` fence.
 - Write the one line from the tool's README or description, in plain words.
