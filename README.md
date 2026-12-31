@@ -14,6 +14,7 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) – Anti-slop frontend skill: polished, non-generic sites, checked in a real browser.
 - [tmac-skills](https://github.com/tyler-macinnis/tmac-skills) – My own skills: a report of every command and skill I can run, built-ins included, and plugin updates.
 - [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) – UI/UX design intelligence: styles, palettes, font pairings and UX guidelines.
+- [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) – Turns a codebase, wiki or docs into an interactive knowledge graph you can explore, search and ask questions about.
 
 ### Connectors (MCP)
 
