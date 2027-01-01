@@ -4,7 +4,7 @@ My current setup, what I'm keeping an eye on, and what I tried and dropped. Most
 
 ## Using
 
-### Claude Code Plugins
+### Claude Code Plugins & Skills
 
 - [archify](https://github.com/tt-a1i/archify) – Turns a description, Mermaid or a codebase into interactive, editable HTML diagrams, checked before delivery.
 - [humanizer](https://github.com/blader/humanizer) – Rewrites AI-sounding text so it reads like a person wrote it, without changing the meaning.

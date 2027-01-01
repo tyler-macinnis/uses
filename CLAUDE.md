@@ -16,7 +16,7 @@ This is the only copy of the format: change it here, not in the command.
 
 Everything lives in `README.md`, in three sections:
 
-- **Using** has subsections in this order: Claude Code Plugins, Situational Plugins, Connectors (MCP), Claude Setup, Dev Tools, VS Code Extensions.
+- **Using** has subsections in this order: Claude Code Plugins & Skills, Situational Plugins, Connectors (MCP), Claude Setup, Dev Tools, VS Code Extensions.
 - **Watching** is one flat list.
 - **Tried** is one flat list of things used and dropped, each with the owner's reason.
 
