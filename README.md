@@ -106,6 +106,7 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 
 - [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) – Guidelines against common LLM coding pitfalls, from Karpathy's observations.
 - [CLI-Anything](https://github.com/HKUDS/CLI-Anything) – Turns any software into a CLI an agent can drive.
+- [pstack](https://github.com/cursor/plugins/tree/main/pstack) – Rigorous agent workflows from a Cursor engineer: playbooks, coding principles and skills that make the agent prove its work.
 - [zword](https://github.com/sai2fast/zword) – Reverse engineering engine built for agents; decompiles whole binaries, answers backed by bytes.
 
 ## Tried
