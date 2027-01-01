@@ -6,7 +6,7 @@ A public Markdown record of the owner's setup: what they use, what they're watch
 
 - `/sync` compares what's installed with the list and asks about the differences.
 - `/sync <change>` records one change in the owner's words, such as `watching owner/repo` or `dropped gstack: too heavy`.
-- It commits and pushes straight to `main`.
+- It commits straight to `main`, then asks before pushing.
 
 Nothing here searches for or suggests new tools. The owner finds them; this repo only records them.
 

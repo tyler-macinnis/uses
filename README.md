@@ -48,16 +48,14 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 
 # Environment
 
-- Windows. Native tools (git, etc.) need C:\... paths, not /c/... MSYS paths.
-- Strip \r (`tr -d '\r'`) from command output used as identifiers (tags, branches).
-- jq is not installed: use PowerShell ConvertFrom-Json or Python.
+- Windows. Use C:\... paths for native tools (git, etc.) in PowerShell and inside scripts; /c/... fails there.
+- In Git Bash, strip \r (`tr -d '\r'`) from Python and other Windows program output before using it as an identifier.
 - Install Python packages only into a venv, never into the global Python.
-- The Cheat Engine MCP bridge is my fork (tyler-macinnis/cheatengine-mcp-bridge): sessions take turns, so several can use it at once. They share one Cheat Engine: the attached process, `scan_all` results and the 4 breakpoint slots are common to all. "Still in use by another MCP client" means a long command is running, or a session started before the fork holds the pipe and needs its connector restarted.
 
 # Working rules
 
-- Test the change for real before committing. Push last.
-- One version bump per release, not one per change, counted from the last released version.
+- Test the change for real before committing. Ask me before pushing.
+- Ask me before bumping a version.
 - Don't turn a one-off request into a CLAUDE.md rule or memory note unless I ask.
 - Before proposing or building a new skill or command, check what already exists and tell me what it already covers.
 - Don't write or commit spec, design or plan docs unless I ask for them.

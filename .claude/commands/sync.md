@@ -3,7 +3,7 @@ description: Bring the list in line with what's installed, or record one change 
 argument-hint: "[change, e.g. watching owner/repo, or dropped gstack: too heavy]"
 ---
 
-Keep `README.md` matching my setup, in the format from CLAUDE.md, then commit and push. Change no other wording. Never search for or suggest tools I didn't name.
+Keep `README.md` matching my setup, in the format from CLAUDE.md, then commit, and push once I say yes. Change no other wording. Never search for or suggest tools I didn't name.
 
 Change: "$ARGUMENTS". Empty means the full comparison.
 
@@ -29,6 +29,6 @@ Ask me about every difference with AskUserQuestion before writing anything: one 
 
 ## Write
 
-Edit `README.md`. If anything changed, commit only that file (`git add -- README.md`) with a message naming the changes, such as `Sync: add Error Lens; drop gstack`. Then `git push`. If the push is rejected, `git pull --rebase` and push again; on a conflict, stop and tell me.
+Edit `README.md`. If anything changed, commit only that file (`git add -- README.md`) with a message naming the changes, such as `Sync: add Error Lens; drop gstack`. Report one line per change (`gstack: Using → Tried`). If nothing changed, say `Nothing to change.` and stop.
 
-Report one line per change (`gstack: Using → Tried`). If nothing changed, say `Nothing to change.`
+Then ask whether to push, with AskUserQuestion: options Push, Not now. On Push, `git push`. If the push is rejected, `git pull --rebase` and push again; on a conflict, stop and tell me.
