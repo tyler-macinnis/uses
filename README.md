@@ -54,7 +54,7 @@ No Claude attribution anywhere in git or on GitHub: commits, PRs, issues, commen
 
 # Working rules
 
-- Test the change for real before committing. Ask me before pushing.
+- Test code changes for real before committing. Ask me before pushing.
 - Ask me before bumping a version.
 - Don't turn a one-off request into a CLAUDE.md rule or memory note unless I ask.
 - Before proposing or building a new skill or command, check what already exists and tell me what it already covers.
